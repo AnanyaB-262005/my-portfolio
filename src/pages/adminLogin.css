@@ -1,0 +1,110 @@
+.admin-login-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle at top, #0f172a, #020617);
+  padding: 20px;
+}
+
+/* Glass Card */
+.admin-login-card {
+  width: 100%;
+  max-width: 380px;
+  padding: 40px 30px;
+  border-radius: 18px;
+
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.6);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+
+  text-align: center;
+}
+
+/* Title */
+.admin-login-card h2 {
+  font-size: 1.9rem;
+  font-weight: 800;
+  color: #f8fafc;
+  margin-bottom: 6px;
+}
+
+.admin-login-card p {
+  font-size: 0.9rem;
+  color: #94a3b8;
+  margin-bottom: 28px;
+}
+
+/* Inputs */
+.admin-login-card input {
+  width: 100%;
+  padding: 12px 14px;
+  margin-bottom: 16px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+
+  background: rgba(2, 6, 23, 0.85);
+  color: #e5e7eb;
+  font-size: 0.95rem;
+  outline: none;
+}
+
+.admin-login-card input::placeholder {
+  color: #94a3b8;
+}
+
+.admin-login-card input:focus {
+  border-color: #38bdf8;
+  box-shadow: 0 0 0 2px rgba(56, 189, 248, 0.25);
+}
+
+/* Error */
+.error-text {
+  display: block;
+  font-size: 0.85rem;
+  color: #f87171;
+  margin-bottom: 14px;
+}
+
+/* Button */
+.admin-login-card button {
+  width: 100%;
+  padding: 12px;
+  border-radius: 12px;
+  border: none;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+
+  background: linear-gradient(90deg, #38bdf8, #818cf8);
+  color: #020617;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.admin-login-card button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 30px rgba(56, 189, 248, 0.4);
+}
+.admin-logout-btn {
+  position: absolute;
+  top: 20px;
+  right: 30px;
+
+  background: rgba(248, 113, 113, 0.15);
+  color: #f87171;
+  border: 1px solid rgba(248, 113, 113, 0.4);
+  padding: 8px 16px;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+
+  transition: all 0.25s ease;
+}
+
+.admin-logout-btn:hover {
+  background: #f87171;
+  color: #020617;
+}

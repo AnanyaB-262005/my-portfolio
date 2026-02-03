@@ -1,0 +1,186 @@
+/* ================================
+   HERO SECTION
+================================ */
+
+.hero-section {
+  height: 100vh;
+  padding: 0 6%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: linear-gradient(180deg, #020617, #020617);
+  color: #e5e7eb;
+  box-sizing: border-box;
+}
+
+/* ================================
+   LEFT CONTENT (TEXT)
+================================ */
+
+.hero-left {
+  max-width: 620px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* Name heading */
+.hero-left h1 {
+  font-size: 3.2rem;
+  font-weight: 800;
+  margin-bottom: 10px;
+  letter-spacing: 1px;
+}
+
+/* Animated role text */
+.hero-left h2 {
+  font-size: 1.7rem;
+  font-weight: 600;
+  color: #cbd5f5;
+  margin-bottom: 20px;
+}
+
+/* Description */
+.hero-left p {
+  font-size: 1.05rem;
+  line-height: 1.9;
+  color: #d1d5db;
+  margin-bottom: 30px;
+  max-width: 560px;
+}
+
+/* ================================
+   SOCIAL ICONS + BUTTON
+================================ */
+
+.hero-actions {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+/* Social icons */
+.hero-socials a {
+  font-size: 1.4rem;
+  color: #e5e7eb;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.hero-socials a:hover {
+  color: silver;
+  transform: translateY(-3px);
+}
+
+/* Download CV button */
+.hero-btn {
+  padding: 12px 26px;
+  border-radius: 30px;
+  background: linear-gradient(135deg, silver, #f8fafc);
+  color: #020617;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hero-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(192, 192, 192, 0.4);
+}
+
+/* ================================
+   RIGHT CONTENT (IMAGE)
+================================ */
+
+.hero-right {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-left: 40px;
+}
+
+/* Profile image */
+.hero-right img {
+  width: 280px;
+  height: 280px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid silver;
+  box-shadow: 0 0 45px rgba(192, 192, 192, 0.6);
+}
+
+/* ================================
+   RESPONSIVE (MOBILE)
+================================ */
+
+@media (max-width: 768px) {
+  .hero-section {
+    flex-direction: column-reverse;
+    justify-content: center;
+    padding: 0 8%;
+    text-align: center;
+  }
+
+  .hero-right {
+    margin: 0 0 30px 0;
+  }
+
+  .hero-left h1 {
+    font-size: 2.4rem;
+  }
+
+  .hero-left h2 {
+    font-size: 1.4rem;
+  }
+
+  .hero-actions {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+}
+
+
+/* Social Icons */
+.hero-socials {
+  display: flex;
+  gap: 18px;
+}
+
+.hero-socials a {
+  width: 38px;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hero-socials img {
+  width: 22px;
+  height: 22px;
+  filter: brightness(0.9);
+}
+
+/* Hover Effect */
+.hero-socials a:hover {
+  transform: translateY(-4px) scale(1.1);
+  box-shadow: 0 0 15px rgba(192, 192, 192, 0.7);
+  cursor: pointer;
+}
+
+
+.hero-socials img {
+  width: 22px;
+  height: 22px;
+
+  /* FORCE WHITE COLOR */
+  filter: invert(1) brightness(1.8);
+
+  transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+/* Hover effect */
+.hero-socials a:hover img {
+  filter: invert(1) brightness(2.5);
+}

@@ -1,0 +1,242 @@
+
+.about-section {
+  min-height: 100vh;
+  padding: 0 6%;
+  display: flex;
+  align-items: center;
+  background: #020617;
+  color: #e5e7eb;
+}
+
+/* Container */
+.about-container {
+  width: 100%;
+  max-width: 900px;   /* 🔥 limits width */
+  margin: 0 auto;     /* 🔥 centers container */
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 60px;
+}
+.about-content {
+  flex: 1.2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;   /* ✅ centers content under ABOUT */
+  text-align: center;    /* ✅ centers subheading + text */
+}
+.about-content p {
+  max-width: 650px;
+}
+
+
+/* ================================
+   CONTENT
+================================ */
+
+.about-content {
+  flex: 1.2;
+  align-items: center;
+
+}
+
+/* Main heading */
+.about-content h2 {
+  font-size: 3rem;
+  font-weight: 800;
+  margin-bottom: 12px;
+  color: #f8fafc;
+
+  text-align: center;   /* ✅ center ONLY the heading */
+  width: 100%;          /* ensures proper centering */
+}
+
+/* Subheading (role) */
+.about-content h3 {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #38bdf8;
+  margin-bottom: 22px;
+  align-items: center;
+}
+
+/* Description text */
+.about-content p {
+  font-size: 1.05rem;
+  line-height: 1.9;
+  color: #d1d5db;
+  margin-bottom: 18px;
+  max-width: 620px;
+  align-items: center;
+}
+
+/* ================================
+   RESPONSIVE
+================================ */
+
+@media (max-width: 900px) {
+  .about-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .about-content p {
+    max-width: 100%;
+    align-items: center;
+  }
+}
+
+
+/* ================================
+   ABOUT SECTION
+================================ */
+
+.about-section {
+  min-height: 100vh;
+  padding: 0 6%;
+  display: flex;
+  align-items: center;
+  background: #020617;
+  color: #e5e7eb;
+  align-items: center;
+}
+
+/* Container */
+.about-container {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 60px;
+}
+
+/* ================================
+   PROFILE IMAGE
+================================ */
+
+.about-image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.about-image img {
+  width: 390px;
+  height: 420px;
+  border-radius: 50%;
+  object-fit: cover;
+
+  /* SILVER OUTLINE + GLOW */
+  border: 3px solid silver;
+  box-shadow: 0 0 50px rgba(192, 192, 192, 0.55);
+}
+
+/* ================================
+   CONTENT
+================================ */
+
+.about-content {
+  flex: 1.2;
+}
+
+/* Main heading */
+.about-content h2 {
+  font-size: 3rem;
+  font-weight: 800;
+  margin-bottom: 12px;
+  color: #f8fafc;
+}
+
+/* Subheading (role) */
+.about-content h3 {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #38bdf8;
+  margin-bottom: 22px;
+  align-items: center;
+}
+
+/* Description text */
+.about-content p {
+  font-size: 1.05rem;
+  line-height: 1.9;
+  color: #d1d5db;
+  margin-bottom: 18px;
+  max-width: 620px;
+  align-items: center;
+}
+
+/* ================================
+   RESPONSIVE
+================================ */
+
+@media (max-width: 900px) {
+  .about-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .about-content p {
+    max-width: 100%;
+    align-items: center;
+  }
+}
+.about-section {
+  position: relative;
+  overflow: hidden;
+}
+
+/* Floating glow */
+.about-section::after {
+  content: "";
+  position: absolute;
+  width: 420px;
+  height: 420px;
+  background: radial-gradient(circle, rgba(56,189,248,0.18), transparent 70%);
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  animation: floatGlow 12s ease-in-out infinite;
+  z-index: 0;
+}
+
+@keyframes floatGlow {
+  0% { transform: translate(-50%, -50%) scale(1); }
+  50% { transform: translate(-48%, -52%) scale(1.08); }
+  100% { transform: translate(-50%, -50%) scale(1); }
+}
+.about-content {
+  position: relative;
+  z-index: 1;
+  animation: fadeUp 1s ease forwards;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.about-content h2 {
+  position: relative;
+}
+
+.about-content h2::after {
+  content: "";
+  display: block;
+  width: 70px;
+  height: 3px;
+  margin: 12px auto 0;
+  background: linear-gradient(90deg, #38bdf8, #ffffff);
+  animation: underlinePulse 3s ease-in-out infinite;
+}
+
+@keyframes underlinePulse {
+  0% { width: 50px; opacity: 0.6; }
+  50% { width: 90px; opacity: 1; }
+  100% { width: 50px; opacity: 0.6; }
+}

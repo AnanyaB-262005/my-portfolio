@@ -1,0 +1,258 @@
+
+body {
+  margin: 0;
+  font-family: 'Inter', 'Arial', sans-serif;
+  color: #e5e7eb;
+  background: #020617; /* deep black-blue */
+  overflow-x: hidden;
+}
+
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+section {
+  padding: 60px 50px;
+}
+
+h1, h2, h3 {
+  margin: 0;
+}
+
+a {
+  color: #00f0ff;
+  text-decoration: none;
+}
+
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 70px;
+  padding: 0 24px; /* 🔥 reduced padding */
+  background: #0f172a;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-sizing: border-box; /* IMPORTANT */
+  z-index: 1000;
+}
+
+
+.nav-left h2 {
+  color: #ffffff;
+  font-weight: 600;
+}
+
+/* Right aligned icons */
+.nav-right {
+  display: flex;
+  gap: 20px;
+}
+
+/* Icon styling */
+.nav-right img {
+  width: 24px;
+  height: 24px;
+  filter: invert(1); /* makes icons white */
+  cursor: pointer;
+  transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+/* Hover effect */
+.nav-right img:hover {
+  transform: scale(1.2);
+  filter: drop-shadow(0 0 6px #38bdf8);
+}
+.cursor {
+  display: inline-block;
+  margin-left: 4px;
+  animation: blink 1s infinite;
+}
+
+@keyframes blink {
+  0% { opacity: 1; }
+  50% { opacity: 0; }
+  100% { opacity: 1; }
+}
+@media (max-width: 1024px) {
+  section {
+    flex-direction: column;
+    justify-content: center;
+    padding: 0 40px;
+    height: auto; /* allow section to adjust height */
+  }
+
+  .hero-text {
+    text-align: center !important;
+    margin-bottom: 30px;
+  }
+
+  .hero-image {
+    margin-left: 0 !important;
+    width: 250px;
+    height: 250px;
+  }
+}
+
+@media (max-width: 600px) {
+  section {
+    padding: 20px;
+  }
+
+  .hero-image img {
+    width: 200px;
+    height: 200px;
+  }
+}
+div.skills-row {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+}
+div.skills-row > div {
+  scroll-snap-align: start;
+}
+.skill-card:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 20px #38bdf8;
+}
+/* skills.css */
+.skills-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+@media (max-width: 1024px) {
+  .skills-container {
+    gap: 25px;
+  }
+}
+
+@media (max-width: 768px) {
+  .skills-container {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .skill-card {
+    width: 110px;
+    margin: 15px;
+  }
+
+  h2 {
+    font-size: 2.2rem !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .skill-card {
+    width: 100px;
+    margin: 10px;
+  }
+
+  h2 {
+    font-size: 2rem !important;
+  }
+}
+.timeline {
+  font-size: 0.8rem;
+  color: #cbd5e1;
+}
+.background-orbs {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+}
+
+.orb {
+  position: absolute;
+  width: 280px;
+  height: 280px;
+  border-radius: 50%;
+  filter: blur(90px);
+  opacity: 0.35;
+  animation: floatOrb 20s linear infinite;
+}
+
+.orb.blue {
+  background: #38bdf8;
+  top: 10%;
+  left: 5%;
+}
+
+.orb.purple {
+  background: #a78bfa;
+  bottom: 15%;
+  right: 10%;
+  animation-duration: 26s;
+}
+
+.orb.cyan {
+  background: #22d3ee;
+  top: 40%;
+  right: 30%;
+  animation-duration: 30s;
+}
+
+@keyframes floatOrb {
+  0% { transform: translateY(0) translateX(0); }
+  50% { transform: translateY(-60px) translateX(40px); }
+  100% { transform: translateY(0) translateX(0); }
+}
+section {
+  position: relative;
+  z-index: 1;
+}
+
+section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(255,255,255,0.02);
+  backdrop-filter: blur(4px);
+  z-index: -1;
+  border-radius: 24px;
+}
+/* ================================
+   UNIVERSAL SCROLL REVEAL
+================================ */
+
+.reveal {
+  opacity: 0;
+  transform: translateY(30px) scale(0.98);
+  transition: all 0.7s ease;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+/* ================================
+   SECTION TITLE UNDERLINE
+================================ */
+
+.section-title-underline {
+  position: relative;
+  display: inline-block;
+  padding-bottom: 12px;
+}
+
+.section-title-underline::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  width: 70px;
+  height: 3px;
+  background: linear-gradient(90deg, #38bdf8, #ffffff, #38bdf8);
+  transform: translateX(-50%);
+  border-radius: 10px;
+  box-shadow: 0 0 12px rgba(56,189,248,0.6);
+}
